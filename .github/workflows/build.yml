@@ -33,14 +33,45 @@ jobs:
       run: |
         sudo apt update
         sudo apt install --no-install-recommends -y \
-            autoconf automake autopoint cmake \
-            bison build-essential flex gawk \
-            gettext git gperf libtool libtool-bin \
-            pkg-config fakeroot kmod cpio doxygen \
-            texinfo help2man libncurses5-dev \
-            zlib1g-dev libsqlite3-dev gcc-multilib ca-certificates zstd \
-            curl dos2unix unzip wget locales xxd libltdl-dev \
-            libgmp3-dev libmpfr-dev libarchive-tools libblkid-dev
+            autoconf \
+            automake \
+            autopoint \
+            bison \
+            build-essential \
+            ca-certificates \
+            cmake \
+            cpio \
+            curl \
+            dos2unix \
+            doxygen \
+            fakeroot \
+            flex \
+            gawk \
+            gcc-multilib \
+            gettext \
+            git \
+            gperf \
+            help2man \
+            kmod \
+            libarchive-tools \
+            libblkid-dev
+            libgmp3-dev \
+            libltdl-dev \
+            libmpfr-dev \
+            libncurses5-dev \
+            libsqlite3-dev \
+            libtool \
+            libtool-bin \
+            locales \
+            m4 \
+            pkg-config \
+            python3-docutils \
+            texinfo \
+            unzip \
+            wget \
+            xxd \
+            zlib1g-dev \
+            zstd
         sudo apt remove -y clang-tidy* ||:
 
         sudo locale-gen --no-purge en_US.UTF-8 ru_RU.UTF-8
