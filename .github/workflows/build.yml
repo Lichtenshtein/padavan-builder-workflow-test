@@ -223,13 +223,13 @@ jobs:
           path: release/${{ matrix.file }}
           retention-days: 7
 
-    - name: Create GitHub Release
-      if: ${{ inputs.create_release == true }}
-      uses: softprops/action-gh-release@v2
-      with:
-        tag_name: build-${{ github.run_number }}
-        name: "Firmware Build #${{ github.run_number }}"
-        files: |
-          release/**/*.trx
-          release/**/*.bin
-          release/**/*.config
+      - name: Create GitHub Release
+        if: ${{ inputs.create_release == true }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: "Firmware Build #${{ github.run_number }}"
+          files: |
+            release/**/*.trx
+            release/**/*.bin
+            release/**/*.config
