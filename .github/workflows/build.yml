@@ -54,7 +54,7 @@ jobs:
             help2man \
             kmod \
             libarchive-tools \
-            libblkid-dev
+            libblkid-dev \
             libgmp3-dev \
             libltdl-dev \
             libmpfr-dev \
